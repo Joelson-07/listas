@@ -1,0 +1,14 @@
+x=[5,8,9,5,4,1,6,3]
+print(x)
+ordenada=sorted(x)
+print(ordenada)
+ultimos=x[-3:]
+print(ultimos)
+indice=x[4:8]
+print(indice)
+x.pop(0)
+print(x)
+x.pop()
+print(x)
+soma=sum(x)
+print(soma)
